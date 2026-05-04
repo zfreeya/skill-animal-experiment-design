@@ -1,0 +1,36 @@
+{
+  "name": "skill-animal-experiment-design",
+  "version": "1.0.0",
+  "description": "Professional animal experiment design assistant with sample size calculator, randomization tools, TCM syndrome animal models, and ethics review guidance. | 专业动物实验设计助手，集成样本量计算、随机分组、中医证候动物模型（脾虚家兔）、伦理审查指导。",
+  "main": "SKILL.md",
+  "keywords": [
+    "skill",
+    "animal-experiment",
+    "experimental-design",
+    "sample-size",
+    "randomization",
+    "rabbit-model",
+    "spleen-deficiency",
+    "tcm",
+    "tcm-syndrome",
+    "ethics-review",
+    "animal-welfare",
+    "research-design",
+    "python-scripts"
+  ],
+  "author": "zfreya",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "scripts/**/*",
+    "references/**/*",
+    "assets/**/*",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "peerDependencies": {
+    "python": ">=3.7.0"
+  }
+}
